@@ -525,13 +525,10 @@
         <p class="lead">Selecciona un banco para revisar las alternativas vigentes de financiamiento y pago disponibles para clientes Tesla.</p>
 
         <div class="bank-grid" aria-label="Seleccionar banco">
-<button class="bank-button" type="button" data-bank="scotiabank" aria-pressed="false"><span class="logo-set single"><img src="assets/scotiabank-new.jpg" alt="Scotiabank"></span><span>3 opciones activas</span></button>
 <button class="bank-button" type="button" data-bank="bci" aria-pressed="false"><span class="logo-set single"><img src="assets/bci-logo.jpg" alt="BCI"></span><span>1 opción activa</span></button>
-<button class="bank-button" type="button" data-bank="bancoChile" aria-pressed="false"><span class="logo-set duo"><img src="assets/banco-de-chile.jpg" alt="Banco de Chile"><img src="assets/logo-edwards.jpg" alt="Banco Edwards Citi"></span><span>1 opción activa</span></button>
 <button class="bank-button" type="button" data-bank="santander" aria-pressed="false"><span class="logo-set single"><img src="assets/santander-consumer-new.gif" alt="Santander Consumer"></span><span>2 opciones activas</span></button>
 <button class="bank-button" type="button" data-bank="tanner" aria-pressed="false"><span class="logo-set single"><img src="assets/tanner.jpg" alt="Tanner Crédito Automotriz"></span><span>1 opción activa</span></button>
 <button class="bank-button" type="button" data-bank="forum" aria-pressed="false"><span class="logo-set single"><img src="assets/forum.jpg" alt="Forum Grupo BBVA"></span><span>1 opción activa</span></button>
-<button class="bank-button" type="button" data-bank="santanderBanco" aria-pressed="false"><span class="logo-set single"><img src="assets/santander.webp" alt="Santander"></span><span>1 opción activa</span></button>
 <button class="bank-button" type="button" data-bank="itau" aria-pressed="false"><span class="logo-set single"><img src="assets/itau.png" alt="Itaú"></span><span>3 opciones activas</span></button>
         </div>
 
@@ -542,11 +539,11 @@
           <div class="detail-title">
             <div class="detail-logo-wrap" id="detailLogos"></div>
             <div>
-              <h2 id="bankName">Scotiabank</h2>
-              <div class="count" id="bankCount">3 opciones activas</div>
+              <h2 id="bankName">BCI</h2>
+              <div class="count" id="bankCount">1 opción activa</div>
             </div>
           </div>
-          <div class="validity" id="bankWindow">Vigente hasta 30 nov 2026</div>
+          <div class="validity" id="bankWindow">Vigente hasta 31 dic 2026</div>
         </div>
         <div class="option-list" id="optionList"></div>
       </aside>
@@ -555,54 +552,6 @@
 
   <script>
     const banks = {
-  "scotiabank": {
-    "name": "Scotiabank",
-    "logos": [
-      {
-        "src": "assets/scotiabank-new.jpg",
-        "alt": "Scotiabank"
-      }
-    ],
-    "window": "Vigente hasta 30 nov 2026",
-    "options": [
-      {
-        "type": "Tarjeta de crédito",
-        "promotion": "24 cuotas 0% interés",
-        "validity": "Marzo 2026 - 30 nov 2026",
-        "notes": "Tarjeta todas. Personal natural. Clientes nuevos o existentes. Contacto: carolina.alvarez@scotiabank.cl.",
-        "how": "Link UPAGO. Si son clientes nuevos, gestionar con ejecutivo Scotiabank.",
-        "simulation": {
-          "rate": 0,
-          "months": 24,
-          "balloon": 30
-        }
-      },
-      {
-        "type": "Crédito de consumo",
-        "promotion": "Hasta 60 meses con tasa 0,79%",
-        "validity": "Marzo 2026 - 30 nov 2026",
-        "notes": "Monto mínimo: $30MM. Contacto: carolina.alvarez@scotiabank.cl.",
-        "how": "Ejecutivo Scotiabank: carolina.alvarez@scotiabank.cl.",
-        "simulation": {
-          "rate": 0.79,
-          "months": 60,
-          "balloon": 30
-        }
-      },
-      {
-        "type": "Crédito de consumo Intelligent",
-        "promotion": "36 cuotas con tasa 0,79%",
-        "validity": "Marzo 2026 - 30 nov 2026",
-        "notes": "Mínimo $30MM. Permite pagar un cuotón del 50% al final, en el mes 36.",
-        "how": "<a href=\"https://www.scotiabankchile.cl/credito-de-consumo/tesla\" target=\"_blank\" rel=\"noopener\">Crédito de consumo Tesla</a>",
-        "simulation": {
-          "rate": 0.79,
-          "months": 36,
-          "balloon": 30
-        }
-      }
-    ]
-  },
   "bci": {
     "name": "BCI",
     "logos": [
@@ -623,34 +572,6 @@
           "rate": 0.49,
           "months": 48,
           "balloon": 30
-        }
-      }
-    ]
-  },
-  "bancoChile": {
-    "name": "Banco de Chile + Edwards | Citi",
-    "logos": [
-      {
-        "src": "assets/banco-de-chile.jpg",
-        "alt": "Banco de Chile"
-      },
-      {
-        "src": "assets/logo-edwards.jpg",
-        "alt": "Banco Edwards Citi"
-      }
-    ],
-    "window": "Vigente hasta 30 nov 2026",
-    "options": [
-      {
-        "type": "Tarjeta de crédito",
-        "promotion": "13 a 36 cuotas con tasa 0,99% mensual",
-        "validity": "1 nov 2026 - 30 nov 2026",
-        "notes": "Todas las tarjetas. CAE 12,68%.",
-        "how": "<a href=\"https://sitiospublicos.bancochile.cl/personas/beneficios/promociones/automotriz-2026\" target=\"_blank\" rel=\"noopener\">Ver promoción Banco de Chile</a>",
-        "simulation": {
-          "rate": 0.99,
-          "months": 36,
-          "balloon": 0
         }
       }
     ]
@@ -699,12 +620,12 @@
         "alt": "Tanner Crédito Automotriz"
       }
     ],
-    "window": "Sin fecha límite",
+    "window": "Vigente hasta 31 dic 2026",
     "options": [
       {
         "type": "Crédito automotriz",
         "promotion": "Tasa 1,19% mensual",
-        "validity": "Sin fecha límite",
+        "validity": "Hasta el 31 dic 2026",
         "notes": "",
         "how": "",
         "simulation": {
@@ -723,41 +644,17 @@
         "alt": "Forum Grupo BBVA"
       }
     ],
-    "window": "Sin fecha límite",
+    "window": "Vigente hasta 31 dic 2026",
     "options": [
       {
         "type": "Crédito automotriz",
         "promotion": "Tasa 1,29% mensual",
-        "validity": "Sin fecha límite",
+        "validity": "Hasta el 31 dic 2026",
         "notes": "",
         "how": "",
         "simulation": {
           "rate": 1.29,
           "months": 36,
-          "balloon": 0
-        }
-      }
-    ]
-  },
-  "santanderBanco": {
-    "name": "Santander Banco",
-    "logos": [
-      {
-        "src": "assets/santander.webp",
-        "alt": "Santander"
-      }
-    ],
-    "window": "Vigente hasta 30 nov 2026",
-    "options": [
-      {
-        "type": "Tarjeta de crédito",
-        "promotion": "25 a 48 cuotas con tasa 0,99% mensual",
-        "validity": "1 sep 2026 - 30 nov 2026",
-        "notes": "CAE 13,22%.",
-        "how": "Solo pago vía link UPAGO.",
-        "simulation": {
-          "rate": 0.99,
-          "months": 48,
           "balloon": 0
         }
       }
@@ -1066,7 +963,7 @@
     if (isCompactViewport()) {
       clearSelection();
     } else {
-      renderBank("scotiabank");
+      renderBank("bci");
       detailPanel.hidden = false;
       placeDetailPanel(buttons[0]);
     }
@@ -1089,7 +986,7 @@
         return;
       }
 
-      renderBank("scotiabank");
+      renderBank("bci");
       detailPanel.hidden = false;
       placeDetailPanel(buttons[0]);
     });
